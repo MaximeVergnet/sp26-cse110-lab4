@@ -1,0 +1,2 @@
+1) The problem is that the function is doing an addition of two strings. this simply outputs the concatenation of the two strings
+2) To fix this bug, we would have to type cast the two nums before doing the addition
